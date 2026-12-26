@@ -1,5 +1,6 @@
 # USB Shield
-![Uploading изображение.png…]()
+
+<img width="986" height="613" alt="изображение" src="https://github.com/user-attachments/assets/1c961d61-89b2-4da7-b6ef-354e8e4c5953" />
 
 Программа для Windows, которая защищает компьютер от чужих флешек и внешних дисков: работают только разрешённые устройства.
 
